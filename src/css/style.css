@@ -1,0 +1,380 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    background: #000000;
+}
+
+.header {
+    grid-area: header;
+    background: linear-gradient(90deg, #ff6b6b, #7b2ff7);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.header .header-container {
+    display: flex;
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75px;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.header a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header a:hover,
+.header a:focus {
+    text-decoration: none;
+}
+
+
+.header ul {
+    color: #ffffff;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header,
+.header nav,
+.header nav ul {
+    position: relative;
+    z-index: 9999;
+}
+
+.hero::before {
+    z-index: 0;
+}
+
+.hero h2,
+.hero p,
+.hero .botao {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    text-align: center;
+    color: white;
+    padding: 120px 20px;
+    background: url(../image/image-note.png) no-repeat center center/cover;
+    position: relative;
+    min-height: 400px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* escurece levemente a imagem */
+    z-index: 0;
+}
+
+.hero h2,
+.hero p,
+.hero .botao {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.hero .botao {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.hero .botao:hover {
+    background-color: #ffb703;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.botao {
+    background: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease, transform .12s ease, box-shadow .12s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Botão WhatsApp (alias: .botao.zap ou .whatsapp-btn) */
+.botao.zap,
+.whatsapp-btn {
+    background-color: #25D366;
+    /* cor oficial do WhatsApp */
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.18);
+    margin-top: 50px;
+}
+
+.botao:hover {
+    background: #333;
+    color: #fff;
+}
+
+.botao.zap:hover,
+.whatsapp-btn:hover {
+    background-color: #1ebc58;
+    /* ligeiramente mais escuro */
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(30, 188, 88, 0.18);
+}
+
+.botao.zap:active,
+.whatsapp-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.botao.zap:focus-visible,
+.whatsapp-btn:focus-visible {
+    outline: 3px solid rgba(37, 211, 102, 0.22);
+    outline-offset: 3px;
+}
+
+.whatsapp-btn .icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+}
+
+.sobre,
+.servicos,
+.contato {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+.servicos {
+    text-align: center;
+    padding: 60px 20px;
+    background: #000000;
+}
+
+
+.servicos h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+
+.servicos p {
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.projetos {
+    text-align: center;
+    padding: 60px 20px;
+    background: #000000;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.projeto {
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: transparent;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 183, 3, 0.2);
+}
+
+.projeto a {
+    text-decoration: none;
+    color: #ffffff;
+    display: block;
+}
+
+.projeto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #ffb703;
+}
+
+.projeto h3 {
+    padding: 20px;
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+    font-weight: 500;
+    background: transparent;
+}
+
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.card {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 20px;
+    color: #fff;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    z-index: 0;
+    transition: opacity 0.3s ease;
+}
+
+
+.card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7));
+    border-radius: 20px;
+    z-index: 1;
+}
+
+
+.card:hover::before {
+    opacity: 1;
+}
+
+
+.card h3,
+.card p {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Imagens de fundo individuais */
+.card:nth-child(1)::before {
+    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60');
+}
+
+
+.card:nth-child(2)::before {
+    background-image: url('https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=400');
+}
+
+
+.card:nth-child(3)::before {
+    background-image: url('https://images.pexels.com/photos/6476584/pexels-photo-6476584.jpeg?auto=compress&cs=tinysrgb&w=800');
+}
+
+
+footer {
+    background: #22223b;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 30px 10px;
+    border-top: 4px solid #7b2ff7;
+}
+
+footer strong {
+    color: #ffb703;
+}
+
+footer .redes {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+footer .redes a {
+    color: #f1f1f1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .redes a:hover {
+    color: #ffb703;
+    transform: scale(1.1);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+
+    .servicos .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
